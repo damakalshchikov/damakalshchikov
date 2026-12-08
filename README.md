@@ -9,9 +9,6 @@
   <a href="mailto:damakalshchikov.work@gmail.com">
     <img src="https://img.shields.io/badge/Email-0A84FF?style=flat-square&logo=thunderbird&logoColor=white" />
   </a>
-  <a href="https://i-am-mad.com">
-    <img src="https://img.shields.io/badge/Website-FF7139?style=flat-square&logo=firefox&logoColor=white" />
-  </a>
 </p>
 
 <table align="center">
